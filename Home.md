@@ -18,7 +18,7 @@ OpenTsiolkovskyはオープンソースの特定の用途にカスタマイズ�
 ## コンパイル
 Windowsの場合は[[こちら|for_windows]]
 
-Mac OS X,Linuxの場合は、ソースコードをダウンロードもしくはクローンしたのち、gccがインストールされている前提で、
+Mac OS X,Linuxの場合は、ソースコードをダウンロードもしくはクローンしたのち、gccとboostがインストールされている前提で、
 
 
     $ cd OpenTsiolkovsky
@@ -30,6 +30,10 @@ Mac OS X,Linuxの場合は、ソースコードをダウンロードもしくは
     $ ./OpenTsiolkovsky
 
 で実行。
+
+boostライブラリはMac OS Xは公式ページからダウンロードしてインストール、Ubuntuなどでは下記の通りでインストールされる。
+
+    $ sudo apt-get install libboost-all-dev
 
 ## 実行
 
