@@ -10,10 +10,13 @@ OpenTsiolkovskyはオープンソースの特定の用途にカスタマイズ�
 * v0.1ではブースタは非対応
 * サブオービタルや地球低軌道の軌道計算まで対応
 * 可視化や最適化やモンテカルロ法などのPythonスクリプトを付属
+* C++のBoostライブラリに依存
 * C++で書かれ、クロスプラットフォーム
 
+＝＝＝＝
 ## コンパイル
 Windowsの場合は[[こちら|for_windows]]
+Mac,Linuxの場合は、ソースコードをダウンロードもしくはクローンしたのち、gccがインストールされている前提で、
 
 
     $ cd OpenTsiolkovsky
@@ -30,12 +33,18 @@ Windowsの場合は[[こちら|for_windows]]
 
     $ ./OpenTsiolkovsky input.json
 
-で引数のjsonファイルを入力ファイルにすることができます。（デフォルトはparams.json）
+引数にjsonファイルを入れることでそのパラメータでの軌道計算ができます。（引数無しの場合、デフォルトはparams.json）
 入力ファイルの中身は[[こちら|input_file]]
+（jsonファイルは人間にもコンピューターにも容易に読み込みのできる形式のテキストファイルです）
+Windowsの場合は
+
+    $ ./OpenTsiolkovsky.exe input.json
+
+
 
 ## 結果
-OpenTsiolkovskyを実行した後は、結果outputフォルダに入ります。
-結果ファイルはjsonファイルのnameに記述されている名前入りのファイルで
+OpenTsiolkovskyを実行した後は、結果はoutputフォルダに入ります。
+出力ファイルはjsonファイルのnameに記述されている文字列がファイル名の一部になります。
 - (name)\_dynamics_xth.csv
 
 ## ツール
@@ -57,20 +66,23 @@ OpenTsiolkovskyを実行した後は、結果outputフォルダに入ります�
 
 	$ python rocket_dunamics.py
 
-とするとoutputフォルダがの中のcsvファイルを読み取ってグラフ化する。スクリプトの中身が簡単なのでカスタマイズしやすい。
+とするとoutputフォルダがの中のcsvファイルを読み取ってグラフ化できます。スクリプトの中身が簡単なのでカスタマイズしやすいです。
 
 ### 最適化ルーチン
 - 軌道最適化
 - 落下位置最適化
 - ステージング最適化
 - 能力最適化
-の最適化が可能だが、初歩的なサンプルとしてopt_test.pyファイルを作ってある。
+の最適化が可能ですが、初歩的なサンプルとしてopt_test.pyファイルを作ってあります。
 
 ### Monte Carlo analysis
-モンテカルロ法により飛翔の分布を算出する。任意のパラメータをガウス分布による分散として、出力し、Tsiolkovskyに計算させ、出力から求めたいものを求める。
-一様分布列を一様乱数からBox-Muller法により出して、パラメータ作りするのが良い。
-pythonではnumpy.random.normal(mu,sigma,num)で出力
+モンテカルロ法により飛翔の分布を算出できます。任意のパラメータをガウス分布による分散として、出力し、Tsiolkovskyに計算させ、出力から求めたいものを求めます。
+一様分布列はpythonではnumpy.random.normal(mu,sigma,num)で出力されます。サンプルスクリプトとしてbinフォルダにmonte_carlo.pyファイルを入れてあります。
 
+	$ python monte_carlo.py
+
+
+＝＝＝＝
 ## Future works
 - 多段切り離ししたときの1段目の重量変更処理を入れる
 - 多段化の部分にブースター対応→初期重量ではなく減少重量にするなど
@@ -86,6 +98,7 @@ pythonではnumpy.random.normal(mu,sigma,num)で出力
 - 質量ゼロなどの際にエラーを吐かせる
 - TVC
 - 空力安定モード
+- boostライブラリの依存をなくす（odeintはヘッダのみ？）
 
 
 ## 軌道投入に成功したかの判断について
