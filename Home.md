@@ -1,1 +1,2 @@
-![Logo](OpenTsiolkovsky/doc/OpenTsiolkovsky_Logo_small.png)
+
+![Logo](wiki/img/OpenTsiolkovsky_Logo_small.png)
