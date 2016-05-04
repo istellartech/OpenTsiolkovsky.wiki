@@ -27,6 +27,7 @@ http://msys2.github.io/
 ## GCCへのパッチあて
 
 なんと面倒なことにこのmingw64のGCC(すくなくとも4.9.2)にはバグがあり、手動でパッチが必要です。
+GCCのバージョン5.3.0（2016/05/05現在）ではこのパッチ当ては必要ありません。
 
     C:\msys64\usr\lib\gcc\x86_64-pc-msys\4.9.2\include\c++\x86_64-pc-msys\bits\c++config.h
 
