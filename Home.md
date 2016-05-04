@@ -1,0 +1,1 @@
+![Logo](OpenTsiolkovsky/doc/OpenTsiolkovsky_Logo_small.png)
