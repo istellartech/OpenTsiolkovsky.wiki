@@ -68,7 +68,7 @@ OpenTsiolkovskyを実行した後は、結果はoutputフォルダに入りま�
 
 ### 結果の可視化（簡易、カスタマイズ簡単版）
 
-	$ python rocket_dunamics.py
+	$ python rocket_dunamics.py (CSV_FILE)
 
 とするとoutputフォルダがの中のcsvファイルを読み取ってグラフ化できます。スクリプトの中身が簡単なのでカスタマイズしやすいです。
 
