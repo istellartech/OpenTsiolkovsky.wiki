@@ -18,9 +18,9 @@ OpenTsiolkovskyはオープンソースの特定の用途にカスタマイズ�
 ## コンパイル
 Windowsの場合は[[こちら|for_windows]]
 
-Mac OS X,Linuxの場合は、ソースコードをダウンロードもしくはクローンしたのち、gccとboostがインストールされている前提で、
+Mac OS X,Linuxの場合は、gccとboostがインストールされている前提で、
 
-
+    $ git clone https://github.com/istellartech/OpenTsiolkovsky.git
     $ cd OpenTsiolkovsky
     $ make
 
