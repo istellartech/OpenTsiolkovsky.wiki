@@ -5,6 +5,7 @@
 ここではBash on Ubuntu on Windows上でOpenTsiolkovskyをコンパイルし動作させる方法を記述します。
 BashをWindowsから使えるようにするためのは他で調べてください。
 
+## インストールと実行
 Windows10上でBash on Ubuntu on Windowsを起動し、
 
     $ sudo apt-get install git
