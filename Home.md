@@ -26,6 +26,7 @@ OpenTsiolkovskyはオープンソースの特定の用途にカスタマイズ�
 ダウンロードの場合は、64bit版Windowsの方は最新版を[Releases](https://github.com/istellartech/OpenTsiolkovsky/releases)のOpenTsiolkovsky_vXX_win64.zipからダウンロード。解凍すると.exeファイルがあります。コマンドプロンプト(スタートメニューから「cmd.exe」で検索すると出てきます)でOpenTsiolkovsky.exeのあるフォルダに移り、実行できます。
 
 Windowsでコンパイルする場合は[[こちら|for_windows]]
+［追記］Windows10上のUbuntu(Bach on Ubuntu on Windows)でコンパイルする場合は[[こちら|for_ubuntu_on_windows]]
 
 Mac OS X,Linuxでコンパイルの場合は、gccとboostがインストールされている前提で、
 
