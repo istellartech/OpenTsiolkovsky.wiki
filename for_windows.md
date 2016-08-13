@@ -55,7 +55,7 @@ GCCのバージョン5.3.0（2016/05/05現在）ではこのパッチ当ては�
 でコンパイルできます。色々エラーはきますがたぶんできます。
 
     $ cd bin
-    $ ./OpenTsiolkovsky
+    $ ./OpenTsiolkovsky.exe
 
 で実行。
 
