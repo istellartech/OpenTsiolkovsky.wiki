@@ -73,5 +73,8 @@ MinGW64でコンパイルしたものはそのままではMsys2(MinGW64)上で�
 * libgcc_s_seh-1.dll
 * libstdc++-6.dll
 
-これは通常のインストールではC:\msys64\mingw64\binの中にあります。
+これは通常のインストールでは C:\msys64\mingw64\bin の中にあります。
 Windowsバイナリを配布する際はこれらDLLを同梱すると良いです。
+
+(0916追記： 上記以外のDLLを要求されることがあります。
+C:\msys64\mingw64\bin と C:\msys64\usr\bin を探せば揃うはずです。)
