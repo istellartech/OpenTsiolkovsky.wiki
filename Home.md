@@ -79,7 +79,7 @@ OpenTsiolkovskyを実行した後は、結果はoutputフォルダに入りま�
 
     $ python create_kml.py (JSON_FILE)
 
-とPythonスクリプトを使うと.kmlファイルが作られます。多段ロケットの場合であれば段ごとのファイルになります。Google Earthなどをインストールしていれば.kmlファイルを読み込むことに寄って飛翔履歴が可視化されます。ライブラリにsimplekmlというものを使っています。
+とPythonスクリプトを使うと.kmlファイルが作られます。多段ロケットの場合であれば段ごとのファイルになります。Google Earthなどをインストールしていれば.kmlファイルを読み込むことに寄って飛翔履歴が可視化されます。ライブラリにsimplekmlというものを使っています。スクリプトの中身では事前にOpenTsiolkovskyによって出力されたCSVファイルを読み込んでいますので、出力結果が正常に出力されているか確認して下さい。
 
     $ pip install simplekml
 
