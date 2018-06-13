@@ -88,7 +88,7 @@ OpenTsiolkovskyを実行した後は、結果はoutputフォルダに入りま�
 ### 結果の可視化
 
 	$ python make_plot.py (JSON_FILE)
-        $ python make_html.py (JSON_FILE)
+    $ python make_html.py (JSON_FILE)
 
 とするとjsonファイルの名前と一致するoutputフォルダ中のcsvファイルを読み取ってグラフ化できます。
 
