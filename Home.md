@@ -64,7 +64,7 @@ Windowsの場合は末尾に.exeが付きます。
 ## 結果
 OpenTsiolkovskyを実行した後は、結果はoutputフォルダに入ります。
 出力ファイルはjsonファイルのnameに記述されている文字列がファイル名の一部になります。
-- (name)\_dynamics_xth.csv
+- (name)\_dynamics_x.csv
 
 ## ツール
 ### 結果のグラフ化
@@ -77,7 +77,7 @@ OpenTsiolkovskyを実行した後は、結果はoutputフォルダに入りま�
 
 ### 飛翔履歴をGoogle Earthにプロット
 
-    $ python create_kml.py (JSON_FILE)
+    $ python make_kml.py (JSON_FILE)
 
 とPythonスクリプトを使うと.kmlファイルが作られます。多段ロケットの場合であれば段ごとのファイルになります。Google Earthなどをインストールしていれば.kmlファイルを読み込むことに寄って飛翔履歴が可視化されます。ライブラリにsimplekmlというものを使っています。スクリプトの中身では事前にOpenTsiolkovskyによって出力されたCSVファイルを読み込んでいますので、出力結果が正常に出力されているか確認して下さい。
 
@@ -85,19 +85,12 @@ OpenTsiolkovskyを実行した後は、結果はoutputフォルダに入りま�
 
 として、インストールしておいて下さい。Windows以外の人はsudoでの実行が必要かもしれません。
 
-### 結果の可視化（簡易、カスタマイズ簡単版）
+### 結果の可視化
 
-	$ python rocket_dunamics.py (CSV_FILE)
+	$ python make_plot.py (JSON_FILE)
+        $ python make_html.py (JSON_FILE)
 
-とするとoutputフォルダがの中のcsvファイルを読み取ってグラフ化できます。スクリプトの中身が簡単なのでカスタマイズしやすいです。
-
-### 最適化ルーチン
-- 軌道最適化
-- 落下位置最適化
-- ステージング最適化
-- 能力最適化
-
-のシューティング法による最適化が可能です。初歩的なサンプルとしてopt_test.pyファイルを作ってあります。
+とするとjsonファイルの名前と一致するoutputフォルダ中のcsvファイルを読み取ってグラフ化できます。
 
 ### Monte Carlo analysis
 モンテカルロ法により落下分布を算出できます。任意のパラメータをガウス分布による分散として、出力し、Tsiolkovskyに計算させ、出力から求めたいものを求めます。
@@ -114,15 +107,8 @@ OpenTsiolkovskyを実行した後は、結果はoutputフォルダに入りま�
 ## Future works
 - 多段切り離ししたときの1段目の重量変更処理を入れる
 - 多段化の部分にブースター対応→初期重量ではなく減少重量にするなど
-- rocketクラスとrocket_dunamicsクラスの整理
 - 説明文
 - CL,CDを迎角の変数に
 - 時間要素から時刻込みの軌道要素出力
-- ユリアス時刻の実装
-- 時刻機能実装
-- KMLファイルに時刻付与し、アニメーションに
-- 英語説明
 - 例外処理
 - 質量ゼロなどの際にエラーを吐かせる
-- TVC
-- boostライブラリの依存をなくす（odeintはヘッダのみ？）
